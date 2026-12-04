@@ -8,7 +8,7 @@ load_dotenv(ROOT / ".env")
 
 SOURCE = {
     "host": os.getenv("SOURCE_DB_HOST"),
-    "port": int(os.getenv("SOURCE_DB_PORT", "5432")),
+    "port": int(os.getenv("SOURCE_DB_PORT") or 5432),
     "database": os.getenv("SOURCE_DB_NAME", "postgres"),
     "username": os.getenv("SOURCE_DB_USER"),
     "password": os.getenv("SOURCE_DB_PASSWORD"),
