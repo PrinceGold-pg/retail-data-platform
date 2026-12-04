@@ -24,6 +24,9 @@ def init_warehouse(wh):
     log.info("Warehouse staging schema initialised")
 
 def _newer(a, b):
+    now = datetime.now(timezone.utc)
+    if b is not None and b > now:   # never let a watermark move into the future
+        b = now
     return b if a is None or (b is not None and b > a) else a
 
 def run_table(src, wh, table, cfg, full_refresh):
