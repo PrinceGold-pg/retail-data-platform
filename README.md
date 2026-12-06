@@ -109,3 +109,6 @@ retail-data-platform/
 ├── docs/                warehouse ERD, data quality report, lineage graph
 └── logs/                run logs (git-ignored)
 ```
+## AI assistance disclosure
+
+I used an AI assistant (Claude) during this project for code scaffolding, drafting documentation, and debugging. I ran every command myself, explored the source data, found the data quality problems documented in `docs/data_quality.md`, and tested and validated the pipeline, the dbt models and the analysis results.
