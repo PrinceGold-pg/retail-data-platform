@@ -1,0 +1,6 @@
+payment_method,display_name,method_group
+bank_transfer,Bank Transfer,bank
+card,Card,card
+pay_on_delivery,Pay on Delivery,cash
+ussd,USSD,mobile
+wallet,Wallet,mobile

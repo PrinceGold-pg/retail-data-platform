@@ -6,6 +6,7 @@ profile: retail_dw
 model-paths: ["models"]
 seed-paths: ["seeds"]
 test-paths: ["tests"]
+macro-paths: ["macros"]
 
 models:
   retail_dw:
@@ -15,3 +16,7 @@ models:
     marts:
       +materialized: table
       +schema: analytics
+
+seeds:
+  retail_dw:
+    +schema: analytics
